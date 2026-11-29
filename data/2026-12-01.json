@@ -1,0 +1,24 @@
+{
+  "date": "2026-12-01",
+  "weekday": "Tue",
+  "closed": false,
+  "ingredients_raw": "Mixed mushroom, roasted onion, mozzarella, truffle pecorino cheese, garlic olive oil, oregano, parsley",
+  "ingredients": [
+    "Mixed mushroom",
+    "roasted onion",
+    "mozzarella",
+    "truffle pecorino cheese",
+    "garlic olive oil",
+    "oregano",
+    "parsley"
+  ],
+  "ingredients_normalized": [
+    "mixed mushroom",
+    "roasted onion",
+    "mozzarella",
+    "truffle pecorino cheese",
+    "garlic olive oil",
+    "oregano",
+    "parsley"
+  ]
+}
