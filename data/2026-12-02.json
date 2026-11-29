@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-02",
+  "weekday": "Wed",
+  "closed": false,
+  "ingredients_raw": "Sweet bell pepper, yellow onion, cheddar cheese, mozzarella, garlic olive oil, parsley",
+  "ingredients": [
+    "Sweet bell pepper",
+    "yellow onion",
+    "cheddar cheese",
+    "mozzarella",
+    "garlic olive oil",
+    "parsley"
+  ],
+  "ingredients_normalized": [
+    "sweet bell pepper",
+    "yellow onion",
+    "cheddar cheese",
+    "mozzarella",
+    "garlic olive oil",
+    "parsley"
+  ]
+}
