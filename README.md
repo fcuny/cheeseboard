@@ -19,18 +19,12 @@ day at a time — the full history lives in `data/` regardless.
 <!-- PIZZA-SCHEDULE:START -->
 | Date | Day | Pizza |
 | --- | --- | --- |
-| 2026-11-23 | Mon | _Closed_ |
-| 2026-11-24 | Tue | Organic tomato, red onion, Valbreso feta cheese, mozzarella, garlic olive oil, lemon juice, organic lemon zest, cilantro |
-| 2026-11-25 | Wed | King Trumpet, Blue Oyster, baby Shiitake, Cremini, Maitake, Honshimeji, Porcini, Chanterelle mushroom, onion, Capricho de Cabra goat cheese, mozzarella, garlic olive oil, oregano, parsley |
-| 2026-11-26 | Thu | _Closed_ |
-| 2026-11-27 | Fri | _Closed_ |
-| 2026-11-28 | Sat | _Closed_ |
-| 2026-11-29 | Sun | _Closed_ |
 | 2026-11-30 | Mon | _Closed_ |
 | 2026-12-01 | Tue | Mixed mushroom, roasted onion, mozzarella, truffle pecorino cheese, garlic olive oil, oregano, parsley |
 | 2026-12-02 | Wed | Sweet bell pepper, yellow onion, cheddar cheese, mozzarella, garlic olive oil, parsley |
 | 2026-12-03 | Thu | Marinated artichoke, organic baby spinach, fresh ricotta made in Berkeley by Belfiore, mozzarella, garlic olive oil, organic lemon zest, parsley |
 | 2026-12-04 | Fri | Organic cauliflower, caramelized onion, pistachio, mozzarella, Montalbán cheese, garlic olive oil, parsley |
+| 2026-12-05 | Sat | Organic tomato, red onion, mozzarella, toasted garlic Parmesan, garlic olive oil, oregano, parsley |
 <!-- PIZZA-SCHEDULE:END -->
 
 ## Files
