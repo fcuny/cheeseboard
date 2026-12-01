@@ -125,7 +125,9 @@ aliases = ["gruyère cheese"]
 
 [ingredients."Moliterno truffle pecorino"]
 category = "cheese"
-aliases = ["moliterno truffle pecorino cheese"]
+# 2026-12-01 dropped the brand ("truffle pecorino cheese"); assumed to be
+# the same Moliterno.
+aliases = ["moliterno truffle pecorino cheese", "truffle pecorino cheese"]
 
 # --- produce --------------------------------------------------------------
 
@@ -183,6 +185,12 @@ aliases = ["porcini"]
 category = "produce"
 aliases = ["chanterelle mushroom"]
 
+# No variety named, so it stays its own ingredient instead of counting
+# toward any of the mushrooms above.
+[ingredients."Mixed mushroom"]
+category = "produce"
+aliases = ["mixed mushroom"]
+
 [ingredients."Sweet bell pepper"]
 category = "produce"
 aliases = ["sweet bell pepper", "organic sweet bell pepper"]
@@ -233,7 +241,7 @@ aliases = ["roasted yam"]
 
 [ingredients."Cauliflower"]
 category = "produce"
-aliases = ["cauliflower"]
+aliases = ["cauliflower", "organic cauliflower"]
 
 [ingredients."Kalamata olive"]
 category = "produce"
