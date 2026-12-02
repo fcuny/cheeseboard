@@ -25,6 +25,8 @@ day at a time — the full history lives in `data/` regardless.
 | 2026-12-03 | Thu | Marinated artichoke, organic baby spinach, fresh ricotta made in Berkeley by Belfiore, mozzarella, garlic olive oil, organic lemon zest, parsley |
 | 2026-12-04 | Fri | Organic cauliflower, caramelized onion, pistachio, mozzarella, Montalbán cheese, garlic olive oil, parsley |
 | 2026-12-05 | Sat | Organic tomato, red onion, mozzarella, toasted garlic Parmesan, garlic olive oil, oregano, parsley |
+| 2026-12-06 | Sun | _Closed_ |
+| 2026-12-07 | Mon | _Closed_ |
 <!-- PIZZA-SCHEDULE:END -->
 
 ## Files
