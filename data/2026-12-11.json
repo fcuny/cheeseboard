@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-11",
+  "weekday": "Fri",
+  "closed": false,
+  "ingredients_raw": "Curried roasted Yukon Gold potato, red onion, Valbreso feta cheese, mozzarella, fresh lime, cilantro",
+  "ingredients": [
+    "Curried roasted Yukon Gold potato",
+    "red onion",
+    "Valbreso feta cheese",
+    "mozzarella",
+    "fresh lime",
+    "cilantro"
+  ],
+  "ingredients_normalized": [
+    "curried roasted yukon gold potato",
+    "red onion",
+    "valbreso feta cheese",
+    "mozzarella",
+    "fresh lime",
+    "cilantro"
+  ]
+}
