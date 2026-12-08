@@ -233,7 +233,7 @@ aliases = ["broccolini"]
 
 [ingredients."Potato"]
 category = "produce"
-aliases = ["roasted yukon gold potato"]
+aliases = ["roasted yukon gold potato", "curried roasted yukon gold potato"]
 
 [ingredients."Yam"]
 category = "produce"
@@ -359,4 +359,4 @@ aliases = ["lemon juice"]
 
 [ingredients."Lime"]
 category = "citrus"
-aliases = ["lime"]
+aliases = ["lime", "fresh lime"]
