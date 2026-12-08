@@ -20,11 +20,12 @@ day at a time — the full history lives in `data/` regardless.
 | Date | Day | Pizza |
 | --- | --- | --- |
 | 2026-12-07 | Mon | _Closed_ |
-| 2026-12-08 | Tue | Sweet bell pepper, yellow onion, cheddar cheese, mozzarella, garlic olive oil, oregano, parsley |
+| 2026-12-08 | Tue | Sweet bell pepper, red onion, cheddar cheese, mozzarella, garlic olive oil, oregano, parsley |
 | 2026-12-09 | Wed | Cremini mushroom, organic baby kale, mozzarella, Caciocavallo cheese, garlic olive oil, parsley |
 | 2026-12-10 | Thu | Crushed tomato, red onion, aged Asiago cheese, mozzarella, garlic olive oil, oregano, parsley |
 | 2026-12-11 | Fri | Curried roasted Yukon Gold potato, red onion, Valbreso feta cheese, mozzarella, fresh lime, cilantro |
 | 2026-12-12 | Sat | Organic baby spinach, red onion, Valbreso feta cheese, mozzarella, house made tomato sauce, parsley |
+| 2026-12-13 | Sun | _Closed_ |
 <!-- PIZZA-SCHEDULE:END -->
 
 ## Files
