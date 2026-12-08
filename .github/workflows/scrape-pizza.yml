@@ -12,6 +12,8 @@ jobs:
     permissions:
       contents: write
       pull-requests: write
+      # To dispatch test.yml on the scrape branch (see last step).
+      actions: write
     steps:
       - uses: actions/checkout@v7
 
@@ -55,6 +57,7 @@ jobs:
           } > "$RUNNER_TEMP/pr-body.md"
 
       - name: Open PR with any new/changed data
+        id: cpr
         uses: peter-evans/create-pull-request@v8
         with:
           commit-message: "Update pizza schedule (${{ steps.date.outputs.today }})"
@@ -69,3 +72,13 @@ jobs:
           committer: "pizza-bot <pizza-bot@users.noreply.github.com>"
           labels: pizza-data
           assignees: fcuny
+
+      # A PR opened with GITHUB_TOKEN doesn't trigger pull_request workflows,
+      # so the scrape PR would show no checks. workflow_dispatch is exempt from
+      # that rule; the run attaches to the branch head and shows on the PR.
+      - name: Run tests on the scrape branch
+        if: steps.cpr.outputs.pull-request-operation == 'created' || steps.cpr.outputs.pull-request-operation == 'updated'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          BRANCH: ${{ steps.cpr.outputs.pull-request-branch }}
+        run: gh workflow run test.yml --repo "$GITHUB_REPOSITORY" --ref "$BRANCH"
