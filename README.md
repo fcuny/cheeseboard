@@ -26,6 +26,7 @@ day at a time — the full history lives in `data/` regardless.
 | 2026-12-11 | Fri | Curried roasted Yukon Gold potato, red onion, Valbreso feta cheese, mozzarella, fresh lime, cilantro |
 | 2026-12-12 | Sat | Organic baby spinach, red onion, Valbreso feta cheese, mozzarella, house made tomato sauce, parsley |
 | 2026-12-13 | Sun | _Closed_ |
+| 2026-12-14 | Mon | _Closed_ |
 <!-- PIZZA-SCHEDULE:END -->
 
 ## Files
