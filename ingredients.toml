@@ -30,9 +30,6 @@
 # yellow, and green onion"), which the comma split can't take apart.
 "fresh ricotta made in berkeley by belfiore and parmesan with red" = ["fresh ricotta made in berkeley by belfiore", "parmesan", "red onion"]
 "yellow" = ["yellow onion"]
-# Split so the oil keeps its base count and the sage, which is what sets the
-# pizza apart, still shows up as a topping.
-"sage-infused garlic olive oil" = ["garlic olive oil", "sage"]
 
 # --- base -----------------------------------------------------------------
 
@@ -42,7 +39,7 @@ aliases = ["mozzarella"]
 
 [ingredients."Garlic olive oil"]
 category = "base"
-aliases = ["garlic olive oil"]
+aliases = ["garlic olive oil", "sage-infused garlic olive oil"]
 
 # --- cheese ---------------------------------------------------------------
 
@@ -349,10 +346,6 @@ aliases = ["cilantro"]
 [ingredients."Basil"]
 category = "herb"
 aliases = ["basil", "fresh basil"]
-
-[ingredients."Sage"]
-category = "herb"
-aliases = ["sage"]
 
 # --- citrus ---------------------------------------------------------------
 
