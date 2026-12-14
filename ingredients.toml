@@ -39,7 +39,7 @@ aliases = ["mozzarella"]
 
 [ingredients."Garlic olive oil"]
 category = "base"
-aliases = ["garlic olive oil"]
+aliases = ["garlic olive oil", "sage-infused garlic olive oil"]
 
 # --- cheese ---------------------------------------------------------------
 
@@ -239,6 +239,10 @@ aliases = ["roasted yukon gold potato", "curried roasted yukon gold potato"]
 category = "produce"
 aliases = ["roasted yam"]
 
+[ingredients."Butternut squash"]
+category = "produce"
+aliases = ["organic roasted butternut squash"]
+
 [ingredients."Cauliflower"]
 category = "produce"
 aliases = ["cauliflower", "organic cauliflower"]
@@ -341,7 +345,7 @@ aliases = ["cilantro"]
 
 [ingredients."Basil"]
 category = "herb"
-aliases = ["basil"]
+aliases = ["basil", "fresh basil"]
 
 # --- citrus ---------------------------------------------------------------
 

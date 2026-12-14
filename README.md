@@ -19,14 +19,12 @@ day at a time — the full history lives in `data/` regardless.
 <!-- PIZZA-SCHEDULE:START -->
 | Date | Day | Pizza |
 | --- | --- | --- |
-| 2026-12-07 | Mon | _Closed_ |
-| 2026-12-08 | Tue | Sweet bell pepper, red onion, cheddar cheese, mozzarella, garlic olive oil, oregano, parsley |
-| 2026-12-09 | Wed | Cremini mushroom, organic baby kale, mozzarella, Caciocavallo cheese, garlic olive oil, parsley |
-| 2026-12-10 | Thu | Crushed tomato, red onion, aged Asiago cheese, mozzarella, garlic olive oil, oregano, parsley |
-| 2026-12-11 | Fri | Curried roasted Yukon Gold potato, red onion, Valbreso feta cheese, mozzarella, garlic olive oil, fresh lime, cilantro |
-| 2026-12-12 | Sat | Organic baby spinach, red onion, Valbreso feta cheese, mozzarella, house made tomato sauce, parsley |
-| 2026-12-13 | Sun | _Closed_ |
 | 2026-12-14 | Mon | _Closed_ |
+| 2026-12-15 | Tue | House made tomato sauce, mozzarella, garlic olive oil, basil Parmesan |
+| 2026-12-16 | Wed | Organic tomato, fresh mozzarella made in Berkeley by Belfiore, mozzarella, garlic olive oil, fresh basil |
+| 2026-12-17 | Thu | Broccolini, red onion, cheddar cheese, mozzarella, garlic olive oil, organic lemon zest, parsley |
+| 2026-12-18 | Fri | Cremini mushroom, red onion, mozzarella, garlic olive oil, basil Parmesan |
+| 2026-12-19 | Sat | Organic roasted butternut squash, organic baby kale, Capricho de Cabra goat cheese, mozzarella, sage-infused garlic olive oil, parsley |
 <!-- PIZZA-SCHEDULE:END -->
 
 ## Files

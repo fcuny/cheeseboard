@@ -1,0 +1,20 @@
+{
+  "date": "2026-12-16",
+  "weekday": "Wed",
+  "closed": false,
+  "ingredients_raw": "The Cheese Board Margherita: Organic tomato (Golden Rule Organics), fresh mozzarella made in Berkeley by Belfiore, mozzarella, garlic olive oil, fresh basil",
+  "ingredients": [
+    "Organic tomato",
+    "fresh mozzarella made in Berkeley by Belfiore",
+    "mozzarella",
+    "garlic olive oil",
+    "fresh basil"
+  ],
+  "ingredients_normalized": [
+    "organic tomato",
+    "fresh mozzarella made in berkeley by belfiore",
+    "mozzarella",
+    "garlic olive oil",
+    "fresh basil"
+  ]
+}
