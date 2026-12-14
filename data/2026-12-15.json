@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-15",
+  "weekday": "Tue",
+  "closed": false,
+  "ingredients_raw": "House made tomato sauce, mozzarella, garlic olive oil, basil Parmesan",
+  "ingredients": [
+    "House made tomato sauce",
+    "mozzarella",
+    "garlic olive oil",
+    "basil Parmesan"
+  ],
+  "ingredients_normalized": [
+    "house made tomato sauce",
+    "mozzarella",
+    "garlic olive oil",
+    "basil parmesan"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-19",
+  "weekday": "Sat",
+  "closed": false,
+  "ingredients_raw": "Organic roasted butternut squash, organic baby kale, Capricho de Cabra goat cheese, mozzarella, sage-infused garlic olive oil, parsley",
+  "ingredients": [
+    "Organic roasted butternut squash",
+    "organic baby kale",
+    "Capricho de Cabra goat cheese",
+    "mozzarella",
+    "sage-infused garlic olive oil",
+    "parsley"
+  ],
+  "ingredients_normalized": [
+    "organic roasted butternut squash",
+    "organic baby kale",
+    "capricho de cabra goat cheese",
+    "mozzarella",
+    "sage-infused garlic olive oil",
+    "parsley"
+  ]
+}
