@@ -25,6 +25,7 @@ day at a time — the full history lives in `data/` regardless.
 | 2026-12-17 | Thu | Broccolini, red onion, cheddar cheese, mozzarella, garlic olive oil, organic lemon zest, parsley |
 | 2026-12-18 | Fri | Cremini mushroom, red onion, mozzarella, garlic olive oil, basil Parmesan |
 | 2026-12-19 | Sat | Organic roasted butternut squash, organic baby kale, Capricho de Cabra goat cheese, mozzarella, sage-infused garlic olive oil, parsley |
+| 2026-12-20 | Sun | _Closed_ |
 <!-- PIZZA-SCHEDULE:END -->
 
 ## Files
