@@ -1,0 +1,20 @@
+{
+  "date": "2026-12-23",
+  "weekday": "Wed",
+  "closed": false,
+  "ingredients_raw": "Roasted eggplant, mozzarella, house made tomato sauce, garlic-Parmesan breadcrumb, basil",
+  "ingredients": [
+    "Roasted eggplant",
+    "mozzarella",
+    "house made tomato sauce",
+    "garlic-Parmesan breadcrumb",
+    "basil"
+  ],
+  "ingredients_normalized": [
+    "roasted eggplant",
+    "mozzarella",
+    "house made tomato sauce",
+    "garlic-parmesan breadcrumb",
+    "basil"
+  ]
+}
