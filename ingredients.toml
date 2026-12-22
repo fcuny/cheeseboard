@@ -12,7 +12,8 @@
 # the aliases like any other.
 #
 # Categories: base (on nearly every pizza, left out of leaderboards and
-# similarity), cheese, produce, allium, sauce, nut, herb, citrus.
+# similarity), cheese, produce, allium, sauce, nut, herb, citrus, topping
+# (finishing touches that fit none of the others, like breadcrumbs).
 #
 # A new ingredient that isn't listed here shows up as "unmapped" in the
 # scrape PR and on the site, and fails tests/test_stats.py — add it here.
@@ -247,6 +248,10 @@ aliases = ["organic roasted butternut squash"]
 category = "produce"
 aliases = ["cauliflower", "organic cauliflower"]
 
+[ingredients."Eggplant"]
+category = "produce"
+aliases = ["roasted eggplant"]
+
 [ingredients."Kalamata olive"]
 category = "produce"
 aliases = ["kalamata olive"]
@@ -364,3 +369,9 @@ aliases = ["lemon juice"]
 [ingredients."Lime"]
 category = "citrus"
 aliases = ["lime", "fresh lime"]
+
+# --- topping --------------------------------------------------------------
+
+[ingredients."Garlic-Parmesan breadcrumb"]
+category = "topping"
+aliases = ["garlic-parmesan breadcrumb"]
