@@ -26,14 +26,15 @@ CATEGORIES = {
     "nut": "Nuts",
     "herb": "Herbs",
     "citrus": "Citrus",
+    "topping": "Toppings",
     "unmapped": "Unmapped",
 }
 BASE = "base"
 UNMAPPED = "unmapped"
 
 # Categories with enough variety to be worth a leaderboard and rows in the
-# weekly table on the home page. Nuts and citrus are too sparse (a couple of
-# ingredients, mostly seen once); they still have their own pages.
+# weekly table on the home page. Nuts, citrus and toppings are too sparse (a
+# couple of ingredients, mostly seen once); they still have their own pages.
 FEATURED = ("cheese", "produce", "allium", "sauce", "herb")
 
 SLUG_RE = re.compile(r"[^a-z0-9]+")
