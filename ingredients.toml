@@ -107,6 +107,12 @@ aliases = ["basil parmesan", "basil-parmesan"]
 category = "cheese"
 aliases = ["toasted garlic parmesan"]
 
+# Filed under cheese like the toasted garlic Parmesan above: there's no
+# category for bread, and the Parmesan is what it adds to the pizza.
+[ingredients."Garlic-Parmesan breadcrumb"]
+category = "cheese"
+aliases = ["garlic-parmesan breadcrumb"]
+
 [ingredients."Parmesan"]
 category = "cheese"
 aliases = ["parmesan"]
@@ -246,6 +252,10 @@ aliases = ["organic roasted butternut squash"]
 [ingredients."Cauliflower"]
 category = "produce"
 aliases = ["cauliflower", "organic cauliflower"]
+
+[ingredients."Eggplant"]
+category = "produce"
+aliases = ["roasted eggplant"]
 
 [ingredients."Kalamata olive"]
 category = "produce"
