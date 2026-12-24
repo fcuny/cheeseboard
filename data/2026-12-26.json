@@ -2,12 +2,12 @@
   "date": "2026-12-26",
   "weekday": "Sat",
   "closed": false,
-  "ingredients_raw": "Cremini mushroom, organic baby kale, mozzarella, Grana Padano cheese, garlic olive oil, parsley",
+  "ingredients_raw": "Cremini mushroom, organic baby kale, mozzarella, Caciocavallo cheese, garlic olive oil, parsley",
   "ingredients": [
     "Cremini mushroom",
     "organic baby kale",
     "mozzarella",
-    "Grana Padano cheese",
+    "Caciocavallo cheese",
     "garlic olive oil",
     "parsley"
   ],
@@ -15,7 +15,7 @@
     "cremini mushroom",
     "organic baby kale",
     "mozzarella",
-    "grana padano cheese",
+    "caciocavallo cheese",
     "garlic olive oil",
     "parsley"
   ]
