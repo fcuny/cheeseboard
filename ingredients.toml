@@ -31,6 +31,10 @@
 # yellow, and green onion"), which the comma split can't take apart.
 "fresh ricotta made in berkeley by belfiore and parmesan with red" = ["fresh ricotta made in berkeley by belfiore", "parmesan", "red onion"]
 "yellow" = ["yellow onion"]
+# 2026-12-31 leads with the pizza's name ending in "!" instead of ":", and
+# joins the mushrooms to the rest with "with onion".
+"our new year's eve mushroom pizza! king trumpet" = ["king trumpet"]
+"with onion" = ["onion"]
 
 # --- base -----------------------------------------------------------------
 
@@ -148,15 +152,15 @@ aliases = ["organic corn", "local corn"]
 
 [ingredients."Zucchini"]
 category = "produce"
-aliases = ["organic zucchini"]
+aliases = ["zucchini", "organic zucchini"]
 
 [ingredients."Cremini mushroom"]
 category = "produce"
 aliases = ["cremini mushroom", "cremini"]
 
-# The annual Thanksgiving mushroom pizza lists its mushrooms as "King
-# Trumpet, Blue Oyster, ..., and Chanterelle mushroom", so only the last one
-# carries the word "mushroom".
+# The Thanksgiving and New Year's Eve mushroom pizzas list their mushrooms as
+# "King Trumpet, Blue Oyster, ..., and Chanterelle mushroom", so only the last
+# one carries the word "mushroom".
 
 [ingredients."King trumpet mushroom"]
 category = "produce"
@@ -177,6 +181,10 @@ aliases = ["maitake"]
 [ingredients."Honshimeji mushroom"]
 category = "produce"
 aliases = ["honshimeji"]
+
+[ingredients."Hedgehog mushroom"]
+category = "produce"
+aliases = ["hedgehog"]
 
 [ingredients."Porcini mushroom"]
 category = "produce"

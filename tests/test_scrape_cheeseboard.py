@@ -144,6 +144,32 @@ def test_parse_ingredients_drops_pizza_name_containing_a_comma():
     assert normalized == ["mozzarella", "fontina"]
 
 
+def test_parse_ingredients_drops_pizza_name_ending_in_exclamation_mark():
+    raw = "Our New Year's Eve mushroom pizza! King Trumpet, Maitake, mozzarella"
+    ingredients, normalized = sc.parse_ingredients(raw)
+    assert ingredients == ["King Trumpet", "Maitake", "mozzarella"]
+    assert normalized == ["king trumpet", "maitake", "mozzarella"]
+
+
+def test_parse_ingredients_drops_pizza_name_ending_in_exclamation_mark_and_colon():
+    raw = "Our Annual Thanksgiving Mushroom Pizza!: King Trumpet, Blue Oyster"
+    ingredients, _ = sc.parse_ingredients(raw)
+    assert ingredients == ["King Trumpet", "Blue Oyster"]
+
+
+@pytest.mark.parametrize(
+    ("raw", "expected"),
+    [
+        ("Red onion, mozzarella, basil. Enjoy!", ["Red onion", "mozzarella", "basil. Enjoy!"]),
+        ("Red onion, corn! mozzarella", ["Red onion", "corn! mozzarella"]),
+        ("Mozzarella!", ["Mozzarella!"]),
+    ],
+)
+def test_parse_ingredients_keeps_ingredients_around_a_stray_exclamation_mark(raw, expected):
+    ingredients, _ = sc.parse_ingredients(raw)
+    assert ingredients == expected
+
+
 def test_parse_ingredients_drops_leading_and_of_last_item():
     raw = "Red onion, yellow onion, and house made pesto"
     ingredients, normalized = sc.parse_ingredients(raw)

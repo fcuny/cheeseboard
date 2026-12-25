@@ -1,0 +1,24 @@
+{
+  "date": "2026-12-30",
+  "weekday": "Wed",
+  "closed": false,
+  "ingredients_raw": "Zucchini, red onion, Valbreso feta cheese, mozzarella, garlic olive oil, organic lemon zest, parsley",
+  "ingredients": [
+    "Zucchini",
+    "red onion",
+    "Valbreso feta cheese",
+    "mozzarella",
+    "garlic olive oil",
+    "organic lemon zest",
+    "parsley"
+  ],
+  "ingredients_normalized": [
+    "zucchini",
+    "red onion",
+    "valbreso feta cheese",
+    "mozzarella",
+    "garlic olive oil",
+    "organic lemon zest",
+    "parsley"
+  ]
+}

@@ -37,7 +37,10 @@ PAREN_RE = re.compile(r"\([^)]*\)")
 WHITESPACE_RE = re.compile(r"\s+")
 # A named pizza leads with its name, which can itself hold a comma:
 # "The Cheese Board Margherita: Organic tomato, ..." or "Our 4-cheese, 3-onion pie: Mozzarella, ..."
-PIZZA_NAME_RE = re.compile(r"^[^:]*:\s*")
+# A name can also end in "!" alone: "Our New Year's Eve mushroom pizza! King Trumpet, ..."
+# That form has to come before the first comma and lead into an ingredient, so
+# a closing "Enjoy!" doesn't take the whole list with it.
+PIZZA_NAME_RE = re.compile(r"^(?:[^:]*:\s*|[^,!]*!+\s+(?=\w))")
 # The last item of an Oxford-comma list: "red, yellow, and green onion"
 LEADING_AND_RE = re.compile(r"^and\s+", re.IGNORECASE)
 CLOSED_RE = re.compile(r"closed", re.IGNORECASE)
@@ -82,9 +85,10 @@ def parse_ingredients(text: str) -> tuple[list[str], list[str]]:
     """Split an ingredient paragraph into raw and normalized lists.
 
     Parenthetical asides (farm attributions, vegan/cashew footnotes) and a
-    leading pizza name ("The Cheese Board Margherita:") are stripped before
-    splitting on commas — they're not ingredients. So is the "and" that
-    leads the last item of an Oxford-comma list.
+    leading pizza name ("The Cheese Board Margherita:", "Our New Year's Eve
+    mushroom pizza!") are stripped before splitting on commas — they're not
+    ingredients. So is the "and" that leads the last item of an Oxford-comma
+    list.
     """
     cleaned = PIZZA_NAME_RE.sub("", PAREN_RE.sub("", text))
     parts = (LEADING_AND_RE.sub("", part.strip(" .")) for part in cleaned.split(","))
