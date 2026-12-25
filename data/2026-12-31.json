@@ -1,0 +1,38 @@
+{
+  "date": "2026-12-31",
+  "weekday": "Thu",
+  "closed": false,
+  "ingredients_raw": "Our New Year's Eve mushroom pizza! King Trumpet, Maitake, baby shiitake, Honshimeji, Hedgehog, Blue Oyster, Porcini, and Chanterelle mushroom,  with onion, mozzarella, garlic olive oil, truffle Pecorino cheese, oregano, parsley",
+  "ingredients": [
+    "Our New Year's Eve mushroom pizza! King Trumpet",
+    "Maitake",
+    "baby shiitake",
+    "Honshimeji",
+    "Hedgehog",
+    "Blue Oyster",
+    "Porcini",
+    "Chanterelle mushroom",
+    "with onion",
+    "mozzarella",
+    "garlic olive oil",
+    "truffle Pecorino cheese",
+    "oregano",
+    "parsley"
+  ],
+  "ingredients_normalized": [
+    "our new year's eve mushroom pizza! king trumpet",
+    "maitake",
+    "baby shiitake",
+    "honshimeji",
+    "hedgehog",
+    "blue oyster",
+    "porcini",
+    "chanterelle mushroom",
+    "with onion",
+    "mozzarella",
+    "garlic olive oil",
+    "truffle pecorino cheese",
+    "oregano",
+    "parsley"
+  ]
+}
