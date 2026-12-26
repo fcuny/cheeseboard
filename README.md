@@ -29,7 +29,8 @@ day at a time — the full history lives in `data/` regardless.
 | 2026-12-28 | Mon | Cremini mushroom, red onion, mozzarella, garlic olive oil, basil Parmesan |
 | 2026-12-29 | Tue | House made tomato sauce, fresh mozzarella made in Berkeley by Belfiore, mozzarella, garlic olive oil, basil |
 | 2026-12-30 | Wed | Zucchini, red onion, Valbreso feta cheese, mozzarella, garlic olive oil, organic lemon zest, parsley |
-| 2026-12-31 | Thu | Our New Year's Eve mushroom pizza! King Trumpet, Maitake, baby shiitake, Honshimeji, Hedgehog, Blue Oyster, Porcini, Chanterelle mushroom, with onion, mozzarella, garlic olive oil, truffle Pecorino cheese, oregano, parsley |
+| 2026-12-31 | Thu | King Trumpet, Maitake, baby shiitake, Cremini, Honshimeji, Hedgehog, Blue Oyster, Porcini, Chanterelle mushroom, with onion, mozzarella, garlic olive oil, truffle Pecorino cheese, oregano, parsley |
+| 2027-01-01 | Fri | _Closed_ |
 <!-- PIZZA-SCHEDULE:END -->
 
 ## Files
