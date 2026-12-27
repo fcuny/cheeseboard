@@ -73,9 +73,10 @@ day at a time — the full history lives in `data/` regardless.
   (today's pizza with "last seen" context, closest earlier pizza, this
   week, per-category leaderboards, rarities, most similar pizzas,
   ingredient-by-week table, and a page per day and per ingredient).
-- `build-site.yml` — builds the site and deploys it to GitHub Pages on
-  every push to `main` that touches the data or the site, plus once a day
-  so "today" keeps moving.
+
+The site is at [fcuny.net/cheeseboard](https://fcuny.net/cheeseboard/).
+fcuny.net builds it from `main` every six hours, so a merge takes a few hours
+to show up. In between, `static/today.js` keeps "today" moving.
 
 ## Local dev
 
