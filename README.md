@@ -79,6 +79,9 @@ The site is at [fcuny.net/cheeseboard](https://fcuny.net/cheeseboard/).
 fcuny.net builds it from `main` every six hours, so a merge takes a few hours
 to show up. In between, `static/today.js` keeps "today" moving.
 
+The old address, `fcuny.github.io/cheeseboard`, redirects there. GitHub Pages serves
+that redirect from its last deployment, so keep Pages turned on.
+
 ## Local dev
 
 Dependencies and script execution are managed with [uv](https://docs.astral.sh/uv/).
