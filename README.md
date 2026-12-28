@@ -76,8 +76,9 @@ day at a time — the full history lives in `data/` regardless.
   ingredient-by-week table, and a page per day and per ingredient).
 
 The site is at [fcuny.net/cheeseboard](https://fcuny.net/cheeseboard/).
-fcuny.net builds it from `main` every six hours, so a merge takes a few hours
-to show up. In between, `static/today.js` keeps "today" moving.
+`publish-site.yml` builds, signs and uploads it when a change reaches `main`,
+and fcuny.net picks it up a few minutes later. In between, `static/today.js`
+keeps "today" moving.
 
 The old address, `fcuny.github.io/cheeseboard`, redirects there. GitHub Pages serves
 that redirect from its last deployment, so keep Pages turned on.

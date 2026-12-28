@@ -53,8 +53,8 @@ Repo: https://github.com/fcuny/cheeseboard (public)
    ingredients), this week, per-category leaderboards, rarities, most
    similar pairs, an ingredient × week table, data coverage, and a page per
    day and per ingredient. "Base" ingredients (mozzarella, garlic olive oil)
-   are left out of leaderboards and similarity. fcuny.net builds
-   the site from `main` every six hours. The scrape PR body lists any
+   are left out of leaderboards and similarity. `publish-site.yml`
+   publishes to fcuny.net on push to `main`. The scrape PR body lists any
    ingredient missing from the taxonomy.
    Styled as a chalkboard menu board (`static/style.css`, one dark theme
    on purpose); the home page features cheese, produce, onions, sauce and
