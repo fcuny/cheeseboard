@@ -28,9 +28,9 @@ jobs:
         with:
           enable-cache: true
 
-      # fcuny.net builds the site from main, so a build that fails has to show
-      # up here. Before the tests, because an ingredient missing from
-      # ingredients.toml fails them but doesn't break the site.
+      # So that a build that fails shows up before the merge. Before the
+      # tests, because an ingredient missing from ingredients.toml fails them
+      # but doesn't break the site.
       # --locked fails if uv.lock is stale instead of silently re-resolving.
       - name: Build the site
         run: uv run --locked build_site.py --data-dir data --taxonomy ingredients.toml --out "$RUNNER_TEMP/site"
