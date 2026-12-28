@@ -19,18 +19,13 @@ day at a time — the full history lives in `data/` regardless.
 <!-- PIZZA-SCHEDULE:START -->
 | Date | Day | Pizza |
 | --- | --- | --- |
-| 2026-12-21 | Mon | Crushed tomato, red onion, Valbreso feta cheese, mozzarella, garlic olive oil, oregano, parsley |
-| 2026-12-22 | Tue | Cremini mushroom, red onion, mozzarella, toasted garlic Parmesan, garlic olive oil, oregano, parsley |
-| 2026-12-23 | Wed | Roasted eggplant, mozzarella, house made tomato sauce, garlic-Parmesan breadcrumb, basil |
-| 2026-12-24 | Thu | Organic tomato, red onion, Valbreso feta cheese, mozzarella, organic lemon zest, garlic olive oil, lemon juice, cilantro |
-| 2026-12-25 | Fri | _Closed_ |
-| 2026-12-26 | Sat | Cremini mushroom, organic baby kale, mozzarella, Caciocavallo cheese, garlic olive oil, parsley |
-| 2026-12-27 | Sun | _Closed_ |
 | 2026-12-28 | Mon | Cremini mushroom, red onion, mozzarella, garlic olive oil, basil Parmesan |
 | 2026-12-29 | Tue | House made tomato sauce, fresh mozzarella made in Berkeley by Belfiore, mozzarella, garlic olive oil, basil |
 | 2026-12-30 | Wed | Zucchini, red onion, Valbreso feta cheese, mozzarella, garlic olive oil, organic lemon zest, parsley |
 | 2026-12-31 | Thu | King Trumpet, Maitake, baby shiitake, Cremini, Honshimeji, Hedgehog, Blue Oyster, Porcini, Chanterelle mushroom, with onion, mozzarella, garlic olive oil, truffle Pecorino cheese, oregano, parsley |
 | 2027-01-01 | Fri | _Closed_ |
+| 2027-01-02 | Sat | _Closed_ |
+| 2027-01-03 | Sun | _Closed_ |
 <!-- PIZZA-SCHEDULE:END -->
 
 ## Files
