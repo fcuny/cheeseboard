@@ -26,6 +26,7 @@ day at a time — the full history lives in `data/` regardless.
 | 2027-01-01 | Fri | _Closed_ |
 | 2027-01-02 | Sat | _Closed_ |
 | 2027-01-03 | Sun | _Closed_ |
+| 2027-01-04 | Mon | _Closed_ |
 <!-- PIZZA-SCHEDULE:END -->
 
 ## Files
