@@ -91,3 +91,7 @@ uv run build_site.py                             # build the site into _site/
 uv run build_site.py --today 2026-10-15          # ... as if it were another day
 uv run build_site.py --list-unmapped             # ingredients missing from ingredients.toml
 ```
+
+## License
+
+The code is licensed under BSD 3-Clause, see [LICENSE](LICENSE).
